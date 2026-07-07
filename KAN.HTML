@@ -1,0 +1,575 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golden Growth Investments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="<!site-header">
+    <div class="brand">
+      <div class="brand-mark">GG</div>
+      <div>
+        <h1>Golden Growth</h1>
+        <p>Investment advisory for long-term wealth.</p>
+      </div>
+    </div>
+    <nav class="site-nav">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#deposit">Deposit</a>
+      <a href="#withdrawal">Withdrawal</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="hero-copy">
+        <p class="eyebrow">Smart investing for a secure future</p>
+        <h2>Build enduring wealth with disciplined strategy.</h2>
+        <p>We help investors discover reliable opportunities, manage risk, and grow wealth with confidence through modern, transparent financial planning.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="button primary">Start investing</a>
+          <a href="#services" class="button secondary">Explore services</a>
+        </div>
+        <div class="hero-highlights">
+          <span>Secure deposits</span>
+          <span>Flexible plans</span>
+          <span>Real-time portfolio insights</span>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="stats-card">
+          <h3>Trusted results</h3>
+          <div class="stats-grid">
+            <div><strong>12%</strong><span>Average growth</span></div>
+            <div><strong>24/7</strong><span>Market insights</span></div>
+            <div><strong>95%</strong><span>Client retention</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Our services</p>
+        <h2>Investment guidance built on clarity and confidence.</h2>
+      </div>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Portfolio planning</h3>
+          <p>Personalized asset allocation and diversification strategies aligned with your goals.</p>
+        </article>
+        <article class="card">
+          <h3>Wealth management</h3>
+          <p>Integrated investment oversight with tax-aware planning and periodic rebalancing.</p>
+        </article>
+        <article class="card">
+          <h3>Retirement advisory</h3>
+          <p>Long-term plans designed to preserve capital while generating reliable income.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section-block alt-bg">
+      <div class="section-heading">
+        <p class="eyebrow">Investor dashboard</p>
+        <h2>Choose your plan and see your projected growth.</h2>
+      </div>
+      <div class="dashboard-layout">
+        <div class="dashboard-card calculator-card">
+          <label for="investmentAmount">Investment amount (GHC)</label>
+          <input id="investmentAmount" type="range" min="200" max="3000" step="50" value="200">
+          <div class="range-labels">
+            <span>200</span>
+            <span>3000</span>
+          </div>
+          <div class="amount-pill" id="selectedAmount">200 GHC</div>
+          <div class="result-box">
+            <div>
+              <p>Daily profit</p>
+              <strong id="dailyProfit">3.50 GHC</strong>
+            </div>
+            <div>
+              <p>Projected profit for 3 months</p>
+              <strong id="projectedProfit">315.00 GHC</strong>
+            </div>
+            <div>
+              <p>Estimated total after 3 months</p>
+              <strong id="totalReturn">515.00 GHC</strong>
+            </div>
+          </div>
+          <div class="action-buttons">
+            <button type="button" class="button primary deposit-button">Deposit</button>
+            <button type="button" class="button secondary withdraw-button">Withdrawal</button>
+          </div>
+          <button type="button" class="button primary invest-button">Invest now</button>
+          <p id="investmentMessage" class="form-message">Select an amount and start investing.</p>
+        </div>
+
+        <div class="dashboard-card plan-card">
+          <h3>Featured plans</h3>
+          <div class="plan-list">
+            <div class="plan-item">
+              <span>200 GHC</span>
+              <p>3.50 GHC daily for 3 months</p>
+            </div>
+            <div class="plan-item">
+              <span>500 GHC</span>
+              <p>8.00 GHC daily for 3 months</p>
+            </div>
+            <div class="plan-item">
+              <span>800 GHC</span>
+              <p>16.00 GHC daily for 3 months</p>
+            </div>
+            <div class="plan-item">
+              <span>1200 GHC</span>
+              <p>22.00 GHC daily for 3 months</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="deposit" class="section-block alt-bg">
+      <div class="section-heading">
+        <p class="eyebrow">Deposit</p>
+        <h2>Deposit securely through MTN Mobile Money.</h2>
+      </div>
+      <div class="deposit-card">
+        <div class="deposit-notice">
+          <p>Deposit to MTN number <strong>0548328369</strong>.</p>
+          <p>Website name: <strong>CHARLLOTE ANTWI</strong>.</p>
+          <p>We are currently facing a wallet problem and fixing the issue, so deposits are being made through our mobile money option digitally.</p>
+          <p>Thank you for choosing <strong>Golden Growth Investment</strong>.</p>
+        </div>
+        <form class="deposit-form">
+          <label>
+            Amount (GHC)
+            <input type="number" min="1" placeholder="Enter amount" required>
+          </label>
+          <label>
+            Transaction ID
+            <input type="text" placeholder="Enter proof of payment ID" required>
+          </label>
+          <button type="submit" class="button primary">Submit deposit proof</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="withdrawal" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Withdrawal</p>
+        <h2>Enter your withdrawal details.</h2>
+      </div>
+      <div class="withdrawal-card">
+        <form class="deposit-form">
+          <label>
+            Amount to withdraw (GHC)
+            <input type="number" min="1" placeholder="Enter amount" required>
+          </label>
+          <label>
+            Mobile network
+            <select required>
+              <option value="">Select network</option>
+              <option value="mtn">MTN</option>
+              <option value="telecel">Telecel</option>
+              <option value="airtel-tigo">AirtelTigo</option>
+            </select>
+          </label>
+          <button type="submit" class="button primary">Submit withdrawal request</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Portfolio highlights</p>
+        <h2>A diversified mix with measurable results.</h2>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <h3>Equities</h3>
+          <p>High-quality companies with strong cash flow and growth potential.</p>
+        </div>
+        <div class="portfolio-card">
+          <h3>Fixed Income</h3>
+          <p>Stability from bonds and income-generating assets.</p>
+        </div>
+        <div class="portfolio-card">
+          <h3>Alternative assets</h3>
+          <p>Selective exposure to real estate, commodities, and private markets.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-block">
+      <div class="content-grid">
+        <div>
+          <p class="eyebrow">About us</p>
+          <h2>Experienced investment advice with a client-first approach.</h2>
+          <p>We partner with individuals and families to turn financial goals into actionable plans. Our decisions are guided by research, risk management, and a commitment to long-term success.</p>
+        </div>
+        <div class="about-stats">
+          <div><span>15+</span><p>Years in the market</p></div>
+          <div><span>300+</span><p>Investors supported</p></div>
+          <div><span>4.8/5</span><p>Client satisfaction</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-block contact-block">
+      <div class="section-heading">
+        <p class="eyebrow">Get started</p>
+        <h2>Ready to grow your financial future?</h2>
+      </div>
+      <form class="contact-form">
+        <label>
+          Name
+          <input type="text" placeholder="Your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Phone
+          <input type="tel" placeholder="024 000 0000">
+        </label>
+        <label>
+          Wallet / payment method
+          <input type="text" placeholder="MTN Mobile Money / Bank / Wallet">
+        </label>
+        <label>
+          Message
+          <textarea rows="5" placeholder="Tell us about your goals"></textarea>
+        </label>
+        <button type="submit" class="button primary">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <div id="investmentModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <h3 id="modalTitle">Investment request received</h3>
+      <p id="modalMessage">Your request is being reviewed.</p>
+      <div id="modalFormWrapper">
+        <form id="investmentForm" class="modal-form">
+          <label>
+            Full name
+            <input type="text" name="name" placeholder="Your full name" required>
+          </label>
+          <label>
+            Phone number
+            <input type="tel" name="phone" placeholder="020 000 0000" required>
+          </label>
+          <label>
+            Preferred payment method
+            <input type="text" name="payment" placeholder="MTN Mobile Money" required>
+          </label>
+          <button type="submit" class="button primary">Submit investment request</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Golden Growth Investments. All rights reserved.</p>
+  </footer>
+  <script src="scripto.js"></script>
+</body>
+</html>
+DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golden Growth Investments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="<!site-header">
+    <div class="brand">
+      <div class="brand-mark">GG</div>
+      <div>
+        <h1>Golden Growth</h1>
+        <p>Investment advisory for long-term wealth.</p>
+      </div>
+    </div>
+    <nav class="site-nav">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#deposit">Deposit</a>
+      <a href="#withdrawal">Withdrawal</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="hero-copy">
+        <p class="eyebrow">Smart investing for a secure future</p>
+        <h2>Build enduring wealth with disciplined strategy.</h2>
+        <p>We help investors discover reliable opportunities, manage risk, and grow wealth with confidence through modern, transparent financial planning.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="button primary">Start investing</a>
+          <a href="#services" class="button secondary">Explore services</a>
+        </div>
+        <div class="hero-highlights">
+          <span>Secure deposits</span>
+          <span>Flexible plans</span>
+          <span>Real-time portfolio insights</span>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="stats-card">
+          <h3>Trusted results</h3>
+          <div class="stats-grid">
+            <div><strong>12%</strong><span>Average growth</span></div>
+            <div><strong>24/7</strong><span>Market insights</span></div>
+            <div><strong>95%</strong><span>Client retention</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Our services</p>
+        <h2>Investment guidance built on clarity and confidence.</h2>
+      </div>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Portfolio planning</h3>
+          <p>Personalized asset allocation and diversification strategies aligned with your goals.</p>
+        </article>
+        <article class="card">
+          <h3>Wealth management</h3>
+          <p>Integrated investment oversight with tax-aware planning and periodic rebalancing.</p>
+        </article>
+        <article class="card">
+          <h3>Retirement advisory</h3>
+          <p>Long-term plans designed to preserve capital while generating reliable income.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section-block alt-bg">
+      <div class="section-heading">
+        <p class="eyebrow">Investor dashboard</p>
+        <h2>Choose your plan and see your projected growth.</h2>
+      </div>
+      <div class="dashboard-layout">
+        <div class="dashboard-card calculator-card">
+          <label for="investmentAmount">Investment amount (GHC)</label>
+          <input id="investmentAmount" type="range" min="200" max="3000" step="50" value="200">
+          <div class="range-labels">
+            <span>200</span>
+            <span>3000</span>
+          </div>
+          <div class="amount-pill" id="selectedAmount">200 GHC</div>
+          <div class="result-box">
+            <div>
+              <p>Daily profit</p>
+              <strong id="dailyProfit">3.50 GHC</strong>
+            </div>
+            <div>
+              <p>Projected profit for 3 months</p>
+              <strong id="projectedProfit">315.00 GHC</strong>
+            </div>
+            <div>
+              <p>Estimated total after 3 months</p>
+              <strong id="totalReturn">515.00 GHC</strong>
+            </div>
+          </div>
+          <div class="action-buttons">
+            <button type="button" class="button primary deposit-button">Deposit</button>
+            <button type="button" class="button secondary withdraw-button">Withdrawal</button>
+          </div>
+          <button type="button" class="button primary invest-button">Invest now</button>
+          <p id="investmentMessage" class="form-message">Select an amount and start investing.</p>
+        </div>
+
+        <div class="dashboard-card plan-card">
+          <h3>Featured plans</h3>
+          <div class="plan-list">
+            <div class="plan-item">
+              <span>200 GHC</span>
+              <p>3.50 GHC daily for 3 months</p>
+            </div>
+            <div class="plan-item">
+              <span>500 GHC</span>
+              <p>8.00 GHC daily for 3 months</p>
+            </div>
+            <div class="plan-item">
+              <span>800 GHC</span>
+              <p>16.00 GHC daily for 3 months</p>
+            </div>
+            <div class="plan-item">
+              <span>1200 GHC</span>
+              <p>22.00 GHC daily for 3 months</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="deposit" class="section-block alt-bg">
+      <div class="section-heading">
+        <p class="eyebrow">Deposit</p>
+        <h2>Deposit securely through MTN Mobile Money.</h2>
+      </div>
+      <div class="deposit-card">
+        <div class="deposit-notice">
+          <p>Deposit to MTN number <strong>0548328369</strong>.</p>
+          <p>Website name: <strong>CHARLLOTE ANTWI</strong>.</p>
+          <p>We are currently facing a wallet problem and fixing the issue, so deposits are being made through our mobile money option digitally.</p>
+          <p>Thank you for choosing <strong>Golden Growth Investment</strong>.</p>
+        </div>
+        <form class="deposit-form">
+          <label>
+            Amount (GHC)
+            <input type="number" min="1" placeholder="Enter amount" required>
+          </label>
+          <label>
+            Transaction ID
+            <input type="text" placeholder="Enter proof of payment ID" required>
+          </label>
+          <button type="submit" class="button primary">Submit deposit proof</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="withdrawal" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Withdrawal</p>
+        <h2>Enter your withdrawal details.</h2>
+      </div>
+      <div class="withdrawal-card">
+        <form class="deposit-form">
+          <label>
+            Amount to withdraw (GHC)
+            <input type="number" min="1" placeholder="Enter amount" required>
+          </label>
+          <label>
+            Mobile network
+            <select required>
+              <option value="">Select network</option>
+              <option value="mtn">MTN</option>
+              <option value="telecel">Telecel</option>
+              <option value="airtel-tigo">AirtelTigo</option>
+            </select>
+          </label>
+          <button type="submit" class="button primary">Submit withdrawal request</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Portfolio highlights</p>
+        <h2>A diversified mix with measurable results.</h2>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <h3>Equities</h3>
+          <p>High-quality companies with strong cash flow and growth potential.</p>
+        </div>
+        <div class="portfolio-card">
+          <h3>Fixed Income</h3>
+          <p>Stability from bonds and income-generating assets.</p>
+        </div>
+        <div class="portfolio-card">
+          <h3>Alternative assets</h3>
+          <p>Selective exposure to real estate, commodities, and private markets.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-block">
+      <div class="content-grid">
+        <div>
+          <p class="eyebrow">About us</p>
+          <h2>Experienced investment advice with a client-first approach.</h2>
+          <p>We partner with individuals and families to turn financial goals into actionable plans. Our decisions are guided by research, risk management, and a commitment to long-term success.</p>
+        </div>
+        <div class="about-stats">
+          <div><span>15+</span><p>Years in the market</p></div>
+          <div><span>300+</span><p>Investors supported</p></div>
+          <div><span>4.8/5</span><p>Client satisfaction</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-block contact-block">
+      <div class="section-heading">
+        <p class="eyebrow">Get started</p>
+        <h2>Ready to grow your financial future?</h2>
+      </div>
+      <form class="contact-form">
+        <label>
+          Name
+          <input type="text" placeholder="Your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Phone
+          <input type="tel" placeholder="024 000 0000">
+        </label>
+        <label>
+          Wallet / payment method
+          <input type="text" placeholder="MTN Mobile Money / Bank / Wallet">
+        </label>
+        <label>
+          Message
+          <textarea rows="5" placeholder="Tell us about your goals"></textarea>
+        </label>
+        <button type="submit" class="button primary">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <div id="investmentModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <h3 id="modalTitle">Investment request received</h3>
+      <p id="modalMessage">Your request is being reviewed.</p>
+      <div id="modalFormWrapper">
+        <form id="investmentForm" class="modal-form">
+          <label>
+            Full name
+            <input type="text" name="name" placeholder="Your full name" required>
+          </label>
+          <label>
+            Phone number
+            <input type="tel" name="phone" placeholder="020 000 0000" required>
+          </label>
+          <label>
+            Preferred payment method
+            <input type="text" name="payment" placeholder="MTN Mobile Money" required>
+          </label>
+          <button type="submit" class="button primary">Submit investment request</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Golden Growth Investments. All rights reserved.</p>
+  </footer>
+  <script src="scripto.js"></script>
+</body>
+</html>
+
